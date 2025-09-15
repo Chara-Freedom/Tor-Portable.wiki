@@ -2,6 +2,7 @@
 
 # Использование
 1. Скачайте [последнюю версию InviZible Pro](https://github.com/Gedsh/InviZible/releases/latest) и установите на телефон. Не качайте с плеймаркета! Программа обновляется в нём с большим опозданием, что сильно влияет на функционал.
+
 2. Зайдите в быстрые настройки и активируйте пункт «Подделать SNI».
 
 ![0](https://ipfs.io/ipfs/bafkreid4fadzpu7oevozatrhhqpyqhvlclj2yhazbtpm5yvdbfeoot6uzm)
