@@ -7,7 +7,7 @@
 
 ![0](https://ipfs.io/ipfs/bafkreid4fadzpu7oevozatrhhqpyqhvlclj2yhazbtpm5yvdbfeoot6uzm)
 
-3. Поменяйте содержимое «Подделать SNI» на ozone.ru.
+3. Поменяйте содержимое «Подделать SNI» на sun6-21.userapi.com.
 
 ![1](https://ipfs.io/ipfs/bafkreiahxim6shsqwstjdshmzqrwry4rqp6sfmuvzaqx7ow2rhukobz434)
 
